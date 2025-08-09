@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Welcome </h2>
+
+ <!---->
+ <div class="form-section" id="registerSection"><!--ده سيكشن خاص بتسجيل وواخد كلاس فورم واديته ,idعشان نقدر نتحكم فى ظهوره فى الجافا-->
+  <h3>Create Account</h3>
+  <input type="text" id="registerName" placeholder="Full Name" required><!--يمنع الفورم فى الارسال لو الخانه فاضيه-->
+  <input type="email" id="registerEmail" placeholder="Email Address" required>
+  <input type="password" id="registerPassword" placeholder="Password" required>
+  <button onclick="register()">Register</button>
+  <div class="switch-link">
+  Already have an account? <a href="#" onclick="showLogin()">Login</a>
+  </div>
+  </div>
+ <!---->
+  <div class="form-section hidden" id="loginSection"><!--واخد كلاس hiddenعشان يكون مخفى فى البدايه--><!--id عشان اقدر اتحكم فيه بالجافا-->
+  <h3>Login</h3>
+  <input type="email" id="loginEmail" placeholder="Email Address" required>
+  <input type="password" id="loginPassword" placeholder="Password" required>
+  <button onclick="login()">Login</button>
+  <div class="switch-link">
+   Don't have an account? <a href="#" onclick="showRegister()">Register</a>
+  </div>
+  </div>
+
+<!---->
+  <div class="form-section hidden" id="profileSection"><!--السكشن ده برضو مخفى وهيظهر بعد  تسجسل الدخول-->
+  <h3>Welcome, <span id="profileName"></span>!</h3>
+  <div class="profile-info">
+  <p><strong>Email:</strong> <span id="profileEmail"></span></p><!--بيعرض ايميل المستخدم داخل span profialEmail-->
+  </div>
+ <button onclick="logout()">Logout</button>
+ </div>
+ </div>
+
+ <script src="main.js"></script>
+
+   
+</body>
+</html>
